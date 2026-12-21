@@ -1,3 +1,3 @@
-# My First GitHub Actions Project
+#  GitHub Actions Project
 
 Learning CI/CD using GitHub Actions.
